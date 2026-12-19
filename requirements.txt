@@ -8,7 +8,7 @@ keyboard>=0.13.5
 
 # ── Windows only ──────────────────────────────────────────────────────────────
 # Install only on Windows — automatically skipped on Linux/macOS
-pywin32>=306
+pywin32>=306; sys_platform == "win32"
 
 # ── Linux system packages (install via apt, not pip) ─────────────────────────
 # sudo apt install xdotool xprintidle
